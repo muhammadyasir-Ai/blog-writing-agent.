@@ -12,6 +12,10 @@ It plans the outline, optionally researches the web, writes each section, and me
 - **Image planner (optional):** proposes images and places them, if a Gemini key is set.
 - **Streamlit UI:** tabs for Plan, Evidence, Markdown Preview, Images and Logs, plus a list of past blogs.
 
+## Screenshot
+
+![Blog Writing Agent UI](docs/screenshot.png)
+
 ## Requirements
 
 - Python 3.10 or newer
